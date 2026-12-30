@@ -1,0 +1,15 @@
+# Settings for Netlify. The site is already built, so there is no build command.
+[build]
+  publish = "."
+
+# PRIVATE UNTIL LAUNCH. This block keeps Google and other search engines out.
+# Delete these four lines when SERHANT. has approved the site.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
