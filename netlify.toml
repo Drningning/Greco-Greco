@@ -2,13 +2,6 @@
 [build]
   publish = "."
 
-# PRIVATE UNTIL LAUNCH. This block keeps Google and other search engines out.
-# Delete these four lines when SERHANT. has approved the site.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
 [[headers]]
   for = "/assets/*"
   [headers.values]

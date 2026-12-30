@@ -24,4 +24,4 @@ User-agent: Bingbot
 Allow: /
 
 
-Sitemap: https://www.grecoandgreconj.com/sitemap.xml
+Sitemap: https://grecoandgreconj.com/sitemap.xml
